@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cronômetro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container" id="container">
+    <h1>Cronômetro</h1>
+    <div id="timer">00:00:00</div>
+    <div id="minutesPassed">Minutos Passados: 0</div>
+
+    <!-- Barra de progresso -->
+    <div class="progress-bar">
+      <div id="progress"></div>
+    </div>
+
+    <!-- Campo de entrada para o cliente digitar os minutos -->
+    <input type="number" id="inputMinutes" placeholder="Minutos" min="0">
+
+    <button id="startStopBtn">Iniciar</button>
+    <button id="resetBtn">Resetar</button>
+    <button id="themeToggleBtn">Alternar Tema</button>
+  </div>
+
+  <!-- Script separado -->
+  <script src="script.js"></script>
+</body>
+</html>
